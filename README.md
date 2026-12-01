@@ -72,13 +72,10 @@ An AI-powered fraud detection and protection platform.
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/aditya-patil-b39445420/?">
+  <a href="https://www.linkedin.com/in/aditya-patil-b39445420/">
     LinkedIn
   </a>
-  |
- 
 </p>
-
 ---
 
 <p align="center">
