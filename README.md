@@ -1,89 +1,103 @@
-<!-- ================= HEADER ================= -->
+<!-- ====================================================== -->
+<!--                    PROFILE HEADER                      -->
+<!-- ====================================================== -->
 
 <h1 align="center">👋 Hey, I'm Aditya Patil</h1>
 
 <h3 align="center">
-  🚀 Full Stack Developer | Java & DSA | Aspiring Software Engineer
+  🚀 Aspiring Full Stack Developer | MERN Stack | Python & AI | Java & DSA
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Real-World+Web+Applications;Exploring+AI+%26+Emerging+Technologies;Java+%26+Data+Structures+Enthusiast;Open+Source+%26+Community+Driven;Turning+Ideas+Into+Reality" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+Real-World+Web+Applications;Learning+MERN+Stack+Development;Exploring+Python+and+Artificial+Intelligence;Practicing+Java+and+Data+Structures;Contributing+to+Open+Source" />
 </p>
 
 <p align="center">
   <a href="https://github.com/patiladitya7664-cell">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/aditya-patil-b39445420/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=patiladitya7664-cell&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" />
 </p>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ====================================================== -->
+<!--                       ABOUT ME                         -->
+<!-- ====================================================== -->
 
 <h2 align="center">⚡ About Me</h2>
 
 <p align="center">
-  <i>Passionate about engineering solutions, exploring technologies, and building products that make a difference.</i>
+  I'm a Computer Science Engineering student passionate about software development,
+  problem-solving, and emerging technologies.
+  I enjoy turning ideas into practical applications and continuously improving my skills.
 </p>
 
 <table align="center">
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
 ### 👨‍💻 Developer Profile
 
 - 🎓 Computer Science Engineering Student
-- 🚀 Full Stack Web Developer
-- ☕ Java & DSA Enthusiast
-- 🤖 Exploring Artificial Intelligence
-- 🌐 Open Source Contributor
-- 💡 Passionate Problem Solver
+- 🌐 Full Stack Web Development
+- ⚛️ MERN Stack Learning & Development
+- ☕ Java & Data Structures
+- 🐍 Python Programming
+- 🤖 Artificial Intelligence
+- 🤝 Open Source Contributor
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### 🎯 Current Focus
 
-- Building scalable web applications
-- Strengthening Java & DSA
-- Backend Development & API Design
-- AI-powered Application Development
-- GitHub & Open Source Collaboration
-- Learning Software Engineering Practices
+- Building real-world web applications
+- Learning React and MERN Stack
+- Improving Java & DSA problem-solving
+- Developing backend APIs
+- Exploring Python and AI integration
+- Understanding Git and GitHub workflows
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🏆_SIH_2026-Selected_Team_Member-00D9FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/💡_Mindset-Continuous_Learning-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SIH_2026-Selected_Team_Member-00D9FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mindset-Continuous_Learning-7C3AED?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <b>My Goal:</b> Transform innovative ideas into impactful software solutions through continuous learning and engineering.
+  <b>My Goal:</b> To become a skilled software engineer by building useful products,
+  solving real-world problems, and learning continuously.
 </p>
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+<!-- ====================================================== -->
+<!--                    TECH STACK                          -->
+<!-- ====================================================== -->
 
 <h2 align="center">🛠️ Technologies & Tools</h2>
 
 <h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
 </p>
 
 <h3 align="center">🎨 Frontend Development</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
+
+<p align="center">
+  <i>React – Currently Learning</i>
 </p>
 
 <h3 align="center">⚙️ Backend Development</h3>
@@ -98,21 +112,23 @@
   <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
-<h3 align="center">🔧 Tools & Platforms</h3>
+<h3 align="center">🔧 Development Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
 </p>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ====================================================== -->
+<!--                    FEATURED PROJECTS                    -->
+<!-- ====================================================== -->
 
 <h2 align="center">🚀 Featured Projects</h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
 <h3 align="center">🌾 FarmNest</h3>
 
@@ -120,30 +136,32 @@
   <b>Direct Farm-to-City Marketplace</b>
 </p>
 
-<p align="center">
-  A digital marketplace designed to connect farmers directly with customers and make agricultural trade more accessible.
+<p>
+  A digital marketplace designed to connect farmers directly with customers
+  and make agricultural trade more accessible.
 </p>
 
-**Tech Stack:**
+<b>Technologies:</b>
+
 - Node.js
 - Express.js
 - MongoDB
 - HTML, CSS & JavaScript
 
-**Highlights:**
-- Full Stack Marketplace
+<b>Highlights:</b>
+
 - Farmer-Customer Connectivity
+- Full Stack Marketplace Development
 - SIH 2026 Selected Project
 
 <p align="center">
   <a href="https://github.com/patiladitya7664-cell/FarmNest-frontend">
-    <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
-</td>
-
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 <h3 align="center">🛡️ ScamShield AI</h3>
 
@@ -151,18 +169,21 @@
   <b>AI-Powered Fraud Detection Platform</b>
 </p>
 
-<p align="center">
-  An intelligent security platform designed to detect digital scams and help protect users against multiple categories of online fraud.
+<p>
+  An intelligent security platform designed to identify digital scams
+  and help protect users against different categories of online fraud.
 </p>
 
-**Tech Stack:**
+<b>Technologies:</b>
+
 - HTML, CSS & JavaScript
 - Node.js & Express.js
 - Python & FastAPI
 - MongoDB
 - Gemini AI
 
-**Highlights:**
+<b>Highlights:</b>
+
 - Multi-Category Fraud Detection
 - Intelligent Risk Assessment
 - AI-Assisted Security Analysis
@@ -170,59 +191,67 @@
 
 <p align="center">
   <a href="https://github.com/patiladitya7664-cell/ScamShield-Ai">
-    <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 ---
 
-<!-- ================= OPEN SOURCE ================= -->
+<!-- ====================================================== -->
+<!--                  OPEN SOURCE & COMMUNITY                -->
+<!-- ====================================================== -->
 
 <h2 align="center">🤝 Open Source & Community</h2>
 
 <h3 align="center">🏛️ ACM 15-Day Dev Challenge</h3>
 
 <p align="center">
-  <b>Building a Culture of Collaboration, Contribution & Continuous Learning.</b>
+  <b>Learn Together. Build Together. Contribute Together.</b>
 </p>
 
-An ACM-focused developer initiative centered around collaborative development and practical open-source experience.
+<p>
+  An ACM-focused developer initiative aimed at encouraging students
+  to learn Git, GitHub, collaborative development, and practical
+  open-source contribution through project-based learning.
+</p>
 
-**Key Focus Areas:**
+<b>Key Focus Areas:</b>
 
-- 🌐 Git & GitHub Workflows
+- 🌐 Git & GitHub Fundamentals
 - 🔀 Fork, Branch & Pull Request
-- 👥 Team-Based Development
-- 💻 Real-World Project Contributions
-- 🚀 Collaborative Problem Solving
-
-<p align="center">
-  <i>Learn together. Build together. Contribute together.</i>
-</p>
+- 👥 Team-Based Collaboration
+- 💻 Practical Project Development
+- 🚀 Open Source Contribution
+- 🧠 Problem-Solving & Learning
 
 ---
 
-<!-- ================= ACHIEVEMENTS ================= -->
+<!-- ====================================================== -->
+<!--                     ACHIEVEMENTS                        -->
+<!-- ====================================================== -->
 
 <h2 align="center">🏆 Achievements & Highlights</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SIH_2026-Selected_Team-00D9FF?style=for-the-badge&logo=trophy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SIH_2026-Selected_Team_Member-00D9FF?style=for-the-badge&logo=trophy&logoColor=white" />
 </p>
 
 - 🏆 Selected Team Member – Smart India Hackathon 2026
-- 🚀 Developing Real-World Full Stack Applications
-- 🤝 Exploring Open Source & Developer Communities
-- 💻 Continuously Improving Java & DSA
-- 🤖 Exploring AI-Powered Software Solutions
+- 🌾 Working on FarmNest – Agricultural Marketplace
+- 🛡️ Developing ScamShield AI – Fraud Detection Platform
+- 🤝 Contributing to Open Source Projects
+- ☕ Improving Java & DSA Skills
+- 🤖 Exploring AI-Powered Applications
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
+<!-- ====================================================== -->
+<!--                    GITHUB ANALYTICS                     -->
+<!-- ====================================================== -->
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -231,38 +260,44 @@ An ACM-focused developer initiative centered around collaborative development an
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patiladitya7664-cell&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" />
 </p>
 
+<h3 align="center">🔥 Contribution Streak</h3>
+
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=patiladitya7664-cell&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
 </p>
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
+<!-- ====================================================== -->
+<!--                   CONTRIBUTION GRAPH                    -->
+<!-- ====================================================== -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=patiladitya7664-cell&bg_color=0D1117&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=patiladitya7664-cell&bg_color=0D1117&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" />
 </p>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<!-- ====================================================== -->
+<!--                       CONNECT                           -->
+<!-- ====================================================== -->
 
 <h2 align="center">🌐 Let's Connect</h2>
 
 <p align="center">
   <a href="https://github.com/patiladitya7664-cell">
-    <img src="https://skillicons.dev/icons?i=github" width="55" />
+    <img src="https://skillicons.dev/icons?i=github" width="50" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/aditya-patil-b39445420/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="55" />
+    <img src="https://skillicons.dev/icons?i=linkedin" width="50" />
   </a>
 </p>
 
 <p align="center">
-  <b>Open to Learning | Collaboration | Innovation</b>
+  <b>Open to Learning | Collaboration | Development | Innovation</b>
 </p>
 
 <h3 align="center">
