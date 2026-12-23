@@ -201,34 +201,7 @@
 
 ---
 
-<!-- ====================================================== -->
-<!--                  OPEN SOURCE & COMMUNITY                -->
-<!-- ====================================================== -->
 
-<h2 align="center">🤝 Open Source & Community</h2>
-
-<h3 align="center">🏛️ ACM 15-Day Dev Challenge</h3>
-
-<p align="center">
-  <b>Learn Together. Build Together. Contribute Together.</b>
-</p>
-
-<p>
-  An ACM-focused developer initiative aimed at encouraging students
-  to learn Git, GitHub, collaborative development, and practical
-  open-source contribution through project-based learning.
-</p>
-
-<b>Key Focus Areas:</b>
-
-- 🌐 Git & GitHub Fundamentals
-- 🔀 Fork, Branch & Pull Request
-- 👥 Team-Based Collaboration
-- 💻 Practical Project Development
-- 🚀 Open Source Contribution
-- 🧠 Problem-Solving & Learning
-
----
 
 <!-- ====================================================== -->
 <!--                     ACHIEVEMENTS                        -->
