@@ -18,28 +18,39 @@
 
 ---
 
-## 👨‍💻 About Me
 
-```yaml
-name: Aditya Patil
-role: Aspiring Software Engineer
-education: Computer Science Engineering
-focus:
-  - Full Stack Development
-  - Java & Data Structures
-  - Artificial Intelligence
-  - Open Source Contribution
 
-currently_learning:
-  - Advanced Java
-  - Data Structures & Algorithms
-  - Backend Development
+\<h2 align="center">⚡ About Me\</h2>
 
-achievement:
-  - SIH 2026 Selected Team Member
+\<p align="center">   \<i>Turning ideas into impactful digital experiences through code.\</i> \</p>
 
-goal: Building impactful real-world software solutions
-```
+\<table align="center"> \<tr> \<td width="50%" valign="top">
+
+### 👨‍💻 Developer Profile
+
+- 🎓 Computer Science Engineering Student
+- 🚀 Full Stack Developer
+- ☕ Java & DSA Enthusiast
+- 🤖 Exploring AI-powered Applications
+- 🌐 Open Source Contributor
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🎯 Current Focus
+
+- Building scalable web applications
+- Strengthening Java & Problem Solving
+- Exploring Backend Architecture
+- Learning AI Integration
+- Collaborating on Open Source Projects
+
+\</td> \</tr> \</table>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/🏆\_SIH_2026-Selected_Team_Member-00D9FF?style=for-the-badge](https://img.shields.io/badge/🏆_SIH_2026-Selected_Team_Member-00D9FF?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/💡\_Mindset-Always_Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/💡_Mindset-Always_Learning-7C3AED?style=for-the-badge)" /> \</p>
+
+\<p align="center">   \<b>My Mission:\</b> Engineer meaningful solutions, explore emerging technologies, and turn challenging ideas into real-world applications. \</p>
+
 
 - 💻 Passionate about developing practical web applications.
 - 🌱 Continuously improving my programming and problem-solving skills.
