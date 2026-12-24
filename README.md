@@ -25,7 +25,7 @@
 ---
 
 <p align="center">
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://aditya-patil-dev.vercel.app">
     <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-Explore-00C9A7?style=for-the-badge" />
   </a>
 </p>
